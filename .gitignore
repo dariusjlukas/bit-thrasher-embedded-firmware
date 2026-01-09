@@ -1,0 +1,13 @@
+# Build artifacts
+*.elf
+*.hex
+*.o
+*.a
+*.d
+build
+
+# Generated protobuf files
+generated-src/
+
+# third_party stamp
+.third_party
